@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="800" viewBox="0 0 1600 800" role="img" aria-labelledby="title description">
+  <title id="title">MatchMind AI football insights</title>
+  <desc id="description">A football stadium scene with an AI match analysis dashboard and live player insights.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#08182b"/>
+      <stop offset="0.55" stop-color="#102c48"/>
+      <stop offset="1" stop-color="#07111f"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="70%" cy="28%" r="70%">
+      <stop offset="0" stop-color="#198bff" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#198bff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="pitch" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#12634d"/>
+      <stop offset="1" stop-color="#092b2b"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#132b46" stop-opacity=".97"/>
+      <stop offset="1" stop-color="#091725" stop-opacity=".97"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3bd5c5"/>
+      <stop offset="1" stop-color="#43a8ff"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="22" stdDeviation="24" flood-color="#020812" flood-opacity=".62"/>
+    </filter>
+    <pattern id="crowd" width="48" height="30" patternUnits="userSpaceOnUse">
+      <circle cx="7" cy="8" r="2" fill="#9dc7f2" opacity=".62"/>
+      <circle cx="24" cy="19" r="2" fill="#54bce4" opacity=".55"/>
+      <circle cx="40" cy="7" r="2" fill="#d2e7fb" opacity=".45"/>
+    </pattern>
+  </defs>
+
+  <rect width="1600" height="800" fill="url(#background)"/>
+  <rect width="1600" height="800" fill="url(#glow)"/>
+
+  <path d="M0 114 Q800 -78 1600 114 L1600 200 Q800 68 0 200Z" fill="#07111f" stroke="#32638a" stroke-opacity=".5" stroke-width="3"/>
+  <path d="M0 178 Q800 66 1600 178 L1600 356 Q800 225 0 356Z" fill="#0c2034"/>
+  <path d="M0 205 Q800 97 1600 205 L1600 327 Q800 215 0 327Z" fill="url(#crowd)" opacity=".8"/>
+  <path d="M0 365 Q800 278 1600 365 L1600 800 L0 800Z" fill="url(#pitch)"/>
+  <path d="M0 495 Q800 405 1600 495" fill="none" stroke="#9ce6d0" stroke-opacity=".35" stroke-width="3"/>
+  <path d="M800 430 L800 800 M700 468 A100 100 0 0 0 900 468" fill="none" stroke="#9ce6d0" stroke-opacity=".32" stroke-width="3"/>
+  <path d="M180 800 L450 420 M1420 800 L1150 420" fill="none" stroke="#9ce6d0" stroke-opacity=".2" stroke-width="3"/>
+
+  <g fill="#eaf7ff">
+    <circle cx="168" cy="140" r="12" opacity=".9"/>
+    <circle cx="1432" cy="140" r="12" opacity=".9"/>
+    <circle cx="220" cy="153" r="8" opacity=".65"/>
+    <circle cx="1380" cy="153" r="8" opacity=".65"/>
+  </g>
+  <path d="M168 140 L302 252 M1432 140 L1298 252" stroke="#bce8ff" stroke-opacity=".22" stroke-width="2"/>
+
+  <g filter="url(#shadow)">
+    <rect x="116" y="220" width="875" height="442" rx="28" fill="url(#panel)" stroke="#4aa9eb" stroke-opacity=".48" stroke-width="2"/>
+    <path d="M144 221h819a28 28 0 0 1 28 28v58H116v-58a28 28 0 0 1 28-28Z" fill="#102741"/>
+    <circle cx="153" cy="274" r="7" fill="#ff737f"/>
+    <circle cx="178" cy="274" r="7" fill="#ffce69"/>
+    <circle cx="203" cy="274" r="7" fill="#4dd8b2"/>
+    <text x="244" y="284" fill="#9ab4cb" font-family="Arial, sans-serif" font-size="18" letter-spacing="2">MATCHMIND / LIVE ANALYSIS</text>
+
+    <text x="160" y="365" fill="#f3f8ff" font-family="Arial, sans-serif" font-size="43" font-weight="700">MatchMind AI</text>
+    <text x="162" y="401" fill="#9db4c9" font-family="Arial, sans-serif" font-size="20">Your intelligent companion for every match</text>
+    <rect x="160" y="430" width="374" height="173" rx="18" fill="#0a1a2a" stroke="#294764"/>
+    <text x="187" y="469" fill="#79a2c2" font-family="Arial, sans-serif" font-size="16" letter-spacing="1.5">MATCH PREDICTION</text>
+    <text x="187" y="525" fill="#f5f9ff" font-family="Arial, sans-serif" font-size="33" font-weight="700">Home side to score</text>
+    <text x="187" y="563" fill="#42d4c0" font-family="Arial, sans-serif" font-size="24" font-weight="700">78% confidence</text>
+    <rect x="187" y="578" width="314" height="8" rx="4" fill="#20394f"/>
+    <rect x="187" y="578" width="245" height="8" rx="4" fill="url(#accent)"/>
+
+    <rect x="557" y="430" width="401" height="173" rx="18" fill="#0a1a2a" stroke="#294764"/>
+    <text x="584" y="469" fill="#79a2c2" font-family="Arial, sans-serif" font-size="16" letter-spacing="1.5">PLAYER SPOTLIGHT</text>
+    <circle cx="618" cy="526" r="28" fill="#173c5b" stroke="#42b9eb" stroke-width="2"/>
+    <path d="M602 551q16-28 32 0" fill="#43a8ff"/>
+    <circle cx="618" cy="517" r="10" fill="#dceeff"/>
+    <text x="663" y="520" fill="#f4f8ff" font-family="Arial, sans-serif" font-size="25" font-weight="700">Impact player</text>
+    <text x="663" y="552" fill="#a2b9cd" font-family="Arial, sans-serif" font-size="18">Form, movement &amp; key moments</text>
+    <path d="M584 580h334" stroke="#233d55" stroke-width="2"/>
+    <text x="584" y="599" fill="#42d4c0" font-family="Arial, sans-serif" font-size="15">INSIGHT UPDATED JUST NOW</text>
+  </g>
+
+  <g transform="translate(1265 473)" filter="url(#shadow)">
+    <circle r="126" fill="#dce8f1" stroke="#73c9ec" stroke-width="7"/>
+    <path d="M0-48 46-15 29 38-29 38-46-15Z" fill="#112840"/>
+    <path d="m0-48 0-48m46 81 48-15m-65 66 18 47m-76-9-18 47m-28-132-47-15" fill="none" stroke="#112840" stroke-width="17" stroke-linecap="round"/>
+    <path d="M-89-59q34-50 89-58m89 58q34 50 0 105M-55 104q55 38 110 0" fill="none" stroke="#112840" stroke-width="15"/>
+    <circle r="116" fill="none" stroke="#fff" stroke-opacity=".52" stroke-width="2"/>
+  </g>
+
+  <text x="112" y="741" fill="#c6d9e8" font-family="Arial, sans-serif" font-size="21" letter-spacing="3">WATCH THE GAME. UNDERSTAND THE MOMENT.</text>
+</svg>

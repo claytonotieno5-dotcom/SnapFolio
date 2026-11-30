@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval' blob: https://cdn.jsdelivr.net; style-src 'self'; connect-src 'self' https://huggingface.co https://*.huggingface.co https://*.hf.co https://cdn.jsdelivr.net; worker-src 'self' blob:; img-src 'self' data:"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/styles.css" />
+    <title>Live System Audio Transcriber</title>
+  </head>
+  <body>
+    <main>
+      <header>
+        <p class="eyebrow">LOCAL LIVE TRANSCRIPTION</p>
+        <h1>Lesson notes, as you listen</h1>
+        <p class="intro">
+          Transcribes audio playing through your Windows output, including speakers,
+          wired headphones, and wireless headphones.
+        </p>
+      </header>
+
+      <section class="privacy-notice" aria-label="Recording notice">
+        <strong>Before starting</strong>
+        <p>
+          Capture only when everyone whose conversation may be heard has agreed.
+          Audio is processed on this PC and is not saved. The transcript stays in
+          the app unless you choose to save it or manually share it.
+        </p>
+        <p class="model-note">
+          The first start downloads the English Whisper model and its ONNX runtime.
+          These downloads do not include or transmit your audio.
+        </p>
+        <label class="consent">
+          <input id="consent" type="checkbox" />
+          <span>I have permission to transcribe the audio in this session.</span>
+        </label>
+      </section>
+
+      <section class="controls" aria-label="Transcription controls">
+        <label for="screen">Screen source</label>
+        <div class="screen-picker">
+          <select id="screen" aria-label="Screen source">
+            <option value="">Loading screens…</option>
+          </select>
+          <button id="refresh" class="secondary" type="button">Refresh</button>
+        </div>
+        <div class="actions">
+          <button id="start" type="button" disabled>Start transcription</button>
+          <button id="stop" class="stop" type="button" disabled>Stop</button>
+          <button id="save" class="secondary" type="button" disabled>Save transcript</button>
+          <button id="enhance-notes" class="secondary" type="button" disabled>
+            Prepare notes in ChatGPT
+          </button>
+        </div>
+        <p id="status" class="status" role="status" aria-live="polite">
+          Choose a screen and confirm the consent notice to begin.
+        </p>
+        <p class="transcript-footnote">
+          This copies the transcript and a notes prompt, then opens ChatGPT.
+          Paste it yourself; nothing is sent automatically.
+        </p>
+      </section>
+
+      <section class="transcript-section">
+        <div class="transcript-heading">
+          <h2>Transcript</h2>
+          <span id="recording-badge" class="recording-badge" hidden>
+            <span class="recording-dot" aria-hidden="true"></span>
+            CAPTURING SYSTEM AUDIO
+          </span>
+        </div>
+        <textarea
+          id="transcript"
+          aria-label="Live transcript"
+          readonly
+          placeholder="Recognized speech will appear here in short segments."
+        ></textarea>
+        <p class="transcript-footnote">
+          English speech recognition runs locally. Expect a short delay while each
+          segment is processed.
+        </p>
+      </section>
+    </main>
+    <script type="module" src="/renderer.js"></script>
+  </body>
+</html>
